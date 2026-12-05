@@ -33,8 +33,8 @@
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/Coder-YourAdm/Coder-your-Adm.git
-cd Coder-your-Adm
+git clone https://github.com/Coder-YourAdm/Shiyun-Classical-Poetry.git
+cd Shiyun-Classical-Poetry
 
 # 2. 安装依赖（约 1–2 分钟）
 npm install
